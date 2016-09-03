@@ -1,1 +1,1 @@
-Welcome to the webmobdev-sample wiki!
+Startseite des webmobdev-sample wiki!
